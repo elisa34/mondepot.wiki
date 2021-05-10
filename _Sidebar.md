@@ -8,6 +8,6 @@
 
 
 # How To Use 
-* [Step 1](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#step-1)
-* [Step 2](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#step-2)
+* [Step 1](https://github.com/elisa34/mondepot/wiki/How-To-Use%3F#step-1)
+* [Step 2](https://github.com/elisa34/mondepot/wiki/How-To-Use%3F#step-2)
 * [Step 3](https://github.com/elisa34/mondepot/wiki/How-To-Use%3F#step-3)
