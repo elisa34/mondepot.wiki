@@ -2,7 +2,7 @@
 
 1. [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate)
 2. [What Is DoliTemplate For? ](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate-for)
-3. [Translation](https://github.com/mondepot/elisa34/wiki#Translation)
+3. [Translation](https://github.com/mondepot/elisa34/wiki#translation-)
 
 # What Is DoliTemplate? 
 
