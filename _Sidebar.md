@@ -7,4 +7,4 @@
 
 
 # How It works 
-* [How To Use DoliTemplate? ](https://github.com/mondepot/elisa34/Wiki/HowToUseDoliTemplate)
+* [How To Use DoliTemplate? ](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F)
