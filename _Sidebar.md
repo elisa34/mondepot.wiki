@@ -8,4 +8,6 @@
 
 
 # How To Use 
-* [How To Use DoliTemplate? ](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#how-to-use-doliTemplate)
+* [Step 1](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#step-1)
+* [Step 2](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#step-2)
+* [Step 3](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#step-3)
