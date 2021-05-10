@@ -12,6 +12,7 @@ Now, open your Dolibarr and go to Setup/Modules-Applications/Install an external
 
 ### [Step 3](https://github.com/elisa34/mondepot/wiki/How-To-Use-%3F#step-3)
 Now you should have the _Dolitemplate_ module that you can activate 
+![step3](https://tinypng.com/web/output/zevneyueuv3502jghwbnny10qjkh43dz/Capture%20d%E2%80%99e%CC%81cran%202021-05-10%20a%CC%80%2015.26.18.png)
 
 ## Advanced Method 
 * [Step 1](https://github.com/elisa34/mondepot/wiki/How-To-Use-%3F##simple-method#step-1)
