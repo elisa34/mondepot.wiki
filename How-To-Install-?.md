@@ -15,5 +15,6 @@ Now you should have the _Dolitemplate_ module and you can activate it
 ![step3](https://tinypng.com/web/output/zevneyueuv3502jghwbnny10qjkh43dz/Capture%20d%E2%80%99e%CC%81cran%202021-05-10%20a%CC%80%2015.26.18.png)
 
 ## Method 2
+* Copy this 
 Copy the following line in _dolibarr/htdocs/custom_
 git clone https://github.com/Eoxia/dolimail.git
