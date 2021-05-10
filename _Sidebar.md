@@ -1,5 +1,5 @@
 # Home
-* [What Is DoliTemplate](https://github.com/mondepot/elisa34/wiki/WhatIsDoliTemplate)
+* [What Is DoliTemplate](https://github.com/mondepot/elisa34/wiki#What-Is-DoliTemplate)
 * [What Is DoliTemplate For](https://github.com/mondepot/elisa34/wiki/WhatIsDoliTemplateFor)
 * [Translation](https://github.com/mondepot/elisa34/wiki/translation)
 
