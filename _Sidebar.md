@@ -1,9 +1,10 @@
 **Wiki**
 
 # Home
-* [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki)
-* [What Is DoliTemplate For? ](https://github.com/elisa34/mondepot/wiki)
-* [Translation](https://github.com/mondepot/elisa34/wiki)
+* [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate)
+* [What Is DoliTemplate For? ](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate-for)
+* [Translation](https://github.com/elisa34/mondepot/wiki#translation)
+
 
 
 # How It works 
