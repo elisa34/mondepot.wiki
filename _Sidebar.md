@@ -19,6 +19,6 @@
 * [Step 3](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#step-3)
 
 # How To Use It 
-* [How to use DoliTemplate](https://github.com/mondepot/elisa34/Wiki/HowToUseIt)
+* [How to use DoliTemplate](https://github.com/mondepot/elisa34/wiki/How-To-Use-It)
 
 
