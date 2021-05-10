@@ -1,7 +1,7 @@
 # Home
-* [What Is DoliTemplate](https://github.com/mondepot/elisa34/wiki#what-is-doliTemplate)
-* [What Is DoliTemplate For](https://github.com/mondepot/elisa34/wiki/WhatIsDoliTemplateFor)
-* [Translation](https://github.com/mondepot/elisa34/wiki/translation)
+* [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate)
+* [What Is DoliTemplate For](https://github.com/elisa34/mondepot/wiki/WhatIsDoliTemplateFor)
+* [Translation](https://github.com/elisa34/mondepot/wiki/translation)
 
 ## How To Install
 ### Simple Method
