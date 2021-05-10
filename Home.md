@@ -6,8 +6,7 @@
 
 # What Is DoliTemplate? 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In ac pellentesque est, sed porta enim. Nam viverra metus est, rutrum luctus augue consequat nec. Phasellus finibus nulla non risus luctus, quis laoreet justo efficitur. Cras justo odio, aliquam eu lorem ac, cursus faucibus lorem. Ut nec est accumsan, consequat quam eget, convallis sapien. Quisque ipsum enim, semper nec tellus vulputate, sagittis porttitor diam. Donec malesuada, lectus at fermentum congue, mi elit consectetur velit, vitae mollis ante elit aliquam tortor. Nulla id condimentum neque. Mauris lobortis libero a nisi dapibus cursus vitae at turpis. Donec ac feugiat velit. Nunc posuere felis ex. Donec eget sapien rhoncus, convallis odio vitae, vulputate lorem. Donec et hendrerit nunc, et facilisis risus. Nam lobortis tristique arcu, vel feugiat felis pretium nec. In rhoncus massa at dictum varius.
-
+DoliTemplate is a module that you can add to your Dolibarr. The module contains many different templates that include substitution variables in order to adapt the content of your emails depending on the subject.
 
 # What Is Dolitemplate For? 
 DoliTemplate was created to: 
