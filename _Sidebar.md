@@ -4,12 +4,12 @@
 * [Translation](https://github.com/elisa34/mondepot/wiki/translation)
 
 ## How To Install
-### Simple Method
+### Method 1
 * [Step 1](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#step-1)
 * [Step 2](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#step-2)
 * [Step 3](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#step-3)
 
-### Advanced Method
+### Method 2
 * Step 1
 * Step 2
 * Step 3
