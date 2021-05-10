@@ -7,5 +7,5 @@
 
 
 
-# How It works 
+# How To Use 
 * [How To Use DoliTemplate? ](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#how-to-use-doliTemplate)
