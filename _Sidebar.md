@@ -10,7 +10,7 @@
 * [Step 3](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#step-3)
 
 ### Method 2
-* [Copy This Line ](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copy-this-line)
+* [Copy This](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copy-this)
 
 ## How To Use It
 * [How To Use DoliTemplate? ](https://github.com/elisa34/mondepot/wiki/How-To-Use-%3F#how-to-use-doliTemplate)
