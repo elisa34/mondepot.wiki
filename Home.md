@@ -9,10 +9,7 @@
 DoliTemplate is a module that you can add to your Dolibarr. The module contains many different templates that include substitution variables in order to adapt the content of your emails depending on the subject.
 
 # What Is Dolitemplate For? 
-DoliTemplate was created to: 
-* .....
-* .....
-* .....
+* DoliTemplate was created to help you with the writing of your emails in Dolibarr, it allows you to gain time as your emails will be prefilled with your information. 
 
 # Translation
 * [French](https://github.com/mondepot/elisa34/wiki/translation/french)
