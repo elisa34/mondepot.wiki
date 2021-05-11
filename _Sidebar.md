@@ -21,8 +21,16 @@
 ## How It Works
 * [How Does It Work?](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#how-does-it-works)
 
+## Available Templates
+* [Product And Services Area](https://github.com/elisa34/mondepot/wiki/available-templates#produc-and-services-area)
+* [Projects Area](https://github.com/elisa34/mondepot/wiki/available-templates#projects-area)
+* [Commerce Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-commercial-proposals-area)
+* [Billing And Payment Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-vendor-invoices-area)
+* [Ticket Area](https://github.com/elisa34/mondepot/wiki/available-templates#ticket-area)
+
 
 ***
+
 
 <a href="https://github.com/elisa34/mondepot/wiki/Home-fr-FR"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png" alt="fr-FR"></a>
 
