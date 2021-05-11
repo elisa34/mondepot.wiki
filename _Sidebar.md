@@ -3,7 +3,6 @@
 
 # Home
 * [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate)
-* [Qu'est ce que DoliTemplate](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#quest-ce-que-dolitemplate)
 * [What Is DoliTemplate For](https://github.com/elisa34/mondepot/wiki/WhatIsDoliTemplateFor)
 * [Translation](https://github.com/elisa34/mondepot/wiki/translation)
 
@@ -29,7 +28,7 @@
 
 # Menu 
 * [Qu'est ce que DoliTemplate](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#quest-ce-que-dolitemplate)
-* [A quoi sert DoliTemplate](https://github.com/elisa34/mondepot/wiki/a-quoi-sert-dolitemplate)
+* [A quoi sert DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#a-quoi-sert-dolitemplate)
 * [Traduction](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#traduction)
 
 ## Comment l'installer? 
