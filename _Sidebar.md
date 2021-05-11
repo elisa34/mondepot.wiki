@@ -44,4 +44,4 @@
 * [Comment utiliser DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Comment-l'utiliser%3F#comment-utiliser-dolitemplate)
 
 ## Comment ça marche? 
-* [Comment ça marche?](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#comment-ca-marche)
+* [Comment ça marche?](https://github.com/elisa34/mondepot/wiki/Comment-%C3%A7a-marche%3F#comment-ca-marche)
