@@ -41,7 +41,7 @@
 * [Copiez ceci](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copiez-ceci)
 
 ## Comment l'utiliser?
-* [Comment utiliser DoliTemplate?](https://github.com/elisa34/mondepot/wiki/How-To-Use-%3F#comment-utiliser-dolitemplate)
+* [Comment utiliser DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Comment-l'utiliser%3F#comment-utiliser-dolitemplate)
 
 ## Comment ça marche? 
 * [Comment ça marche?](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#comment-ca-marche)
