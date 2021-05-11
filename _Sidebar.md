@@ -30,7 +30,7 @@
 # Menu 
 * [Qu'est ce que DoliTemplate](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#quest-ce-que-dolitemplate)
 * [A quoi sert DoliTemplate](https://github.com/elisa34/mondepot/wiki/a-quoi-sert-dolitemplate)
-* [Translation](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#traduction)
+* [Traduction](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#traduction)
 
 ## Comment l'installer? 
 ### Methode 1
