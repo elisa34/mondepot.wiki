@@ -1,22 +1,22 @@
 ### [Module produits et services](https://github.com/elisa34/mondepot/wiki/available-templates#module-produits-et-services)
 * Mail envoi-reception fournisseurs
 
-### [Module projects](https://github.com/elisa34/mondepot/wiki/available-templates#module-projects)
+### [Projects Area](https://github.com/elisa34/mondepot/wiki/available-templates#projects-area)
 * Mail création de projet
 * Mail bilan de projet
 
-### [Module commerce - Proposition commerciale](https://github.com/elisa34/mondepot/wiki/available-templates#module-commerce-proposition-commerciale)
+### [Commerce - Commercial Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-commercial-proposals-area)
 * Mail de proposition commerciale
 * Mail de relance de proposition
 * Mail de 2 ème relance de proposition
 * Mail de clôture de proposition
 
-###  [Module commerce - Commandes](https://github.com/elisa34/mondepot/wiki/available-templates#module-commerce-commandes)
+###  [Commerce - Sales Orders Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-sales-orders-area)
 * Mail envoi de commandes
 * Mail accusé de reception commandes
 * Mail facturation commandes
 
-###  [Module commerce - Proposition commerciale fournisseurs](https://github.com/elisa34/mondepot/wiki/available-templates#module-commerce-proposition-commerciale-fournisseurs)
+###  [Commerce - Vendor Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-vendor-proposals-area)
 * Mail envoi de demande de prix
 * Mail relance demande de prix
 * Mail demande de prix acceptée
@@ -30,7 +30,7 @@
 * Mail envoi facture fournisseur
 * Mail relance facture fournisseur
 
-### [Billing And Payment Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-area)
+### [Billing And Payment Area - Customer Invoices](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-customer-invoices-area)
 * Mail envoi facture
 * Mail relance de facture
 * Mail 2ème relance de facture
