@@ -49,7 +49,7 @@
 ## Templates disponibles 
 * [Module produits et services](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-produits-et-services)
 * [Module projets](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-projets)
-* [Module commerce](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-commerce)
+* [Module commerce](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-commerce---proposition-commerciale)
 * [Module Facturation/Paiement](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-facturationpaiement---facture)
 * [Module ticket](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-ticket)
 
