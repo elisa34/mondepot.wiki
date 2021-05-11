@@ -24,7 +24,7 @@
 ## Available Templates
 * [Product And Services Area](https://github.com/elisa34/mondepot/wiki/available-templates#produc-and-services-area)
 * [Projects Area](https://github.com/elisa34/mondepot/wiki/available-templates#projects-area)
-* [Commerce Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-commercial-proposals-area)
+* [Commerce Area](https://github.com/elisa34/mondepot/wiki/available-templates#commercial-proposals-area)
 * [Billing And Payment Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-vendor-invoices-area)
 * [Ticket Area](https://github.com/elisa34/mondepot/wiki/available-templates#ticket-area)
 
