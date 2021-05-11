@@ -6,7 +6,7 @@
 
 # Qu'est ce que DoliTemplate?
 
-DoliTemplate est un module que vous pouvez ajouter à votre Dolibarre, ce module contient des templates de mails incluant le maximum de variable de substitution afin d'adapter les contenus des mails pour chaque objet.
+DoliTemplate est un module que vous pouvez ajouter à votre Dolibarr, ce module contient des templates de mails incluant le maximum de variable de substitution afin d'adapter les contenus des mails pour chaque objet.
 
 # A quoi sert DoliTemplate?
 * DoliTemplate a été crée pour vous aider dans la rédaction de vos mails, le module vous permet de gagner du temps car les mails sont déja écrits et remplis en fonction des informations fournies.
