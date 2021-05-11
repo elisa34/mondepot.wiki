@@ -22,11 +22,11 @@
 * Mail demande de prix acceptée
 * Mail clôture demande de prix
 
-###  [Module commerce - Commandes fournisseurs](https://github.com/elisa34/mondepot/wiki#module-commerce-commandes-fournisseurs)
+###  [Module commerce - Commandes fournisseurs](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-commerce-commandes-fournisseurs)
 * Mail envoi commande fournisseur
 * Mail relance commande fournisseur
 
-###  [Module commerce - Factures fournisseurs](https://github.com/elisa34/mondepot/wiki#module-commerce-factures-fournisseurs)
+###  [Module commerce - Factures fournisseurs](https://github.com/elisa34/mondepot/wiki/templates-disponibles#module-commerce-factures-fournisseurs)
 * Mail envoi facture fournisseur
 * Mail relance facture fournisseur
 
