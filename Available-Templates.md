@@ -1,43 +1,43 @@
-### [Module produits et services](https://github.com/elisa34/mondepot/wiki/available-templates#module-produits-et-services)
-* Mail envoi-reception fournisseurs
+### [Product And Services Area](https://github.com/elisa34/mondepot/wiki/available-templates#produc-and-services-area)
+* Sending email on Delivery receipt supplier
 
 ### [Projects Area](https://github.com/elisa34/mondepot/wiki/available-templates#projects-area)
-* Mail création de projet
-* Mail bilan de projet
+* Sending email on project recap 
+* Sending email on project summary 
 
 ### [Commerce - Commercial Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-commercial-proposals-area)
-* Mail de proposition commerciale
-* Mail de relance de proposition
-* Mail de 2 ème relance de proposition
-* Mail de clôture de proposition
+* Sending email on commercial proposal
+* Sending email on proposal relaunch
+* Sending email on second proposal relaunch
+* Sending email on end of proposal
 
 ###  [Commerce - Sales Orders Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-sales-orders-area)
-* Mail envoi de commandes
-* Mail accusé de reception commandes
-* Mail facturation commandes
+* Sending email on shipping of order
+* Sending email on delivery receipt
+* Sending email on order billing 
 
 ###  [Commerce - Vendor Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-vendor-proposals-area)
-* Mail envoi de demande de prix
-* Mail relance demande de prix
-* Mail demande de prix acceptée
-* Mail clôture demande de prix
+* Sending email on commercial ask
+* Sending email on relaunch commercial ask 
+* Sending email on commercial ask accepted
+* Sending email on end of commercial ask
 
 ###  [Commerce - Purchase Orders Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-purchase-orders-area)
-* Mail envoi commande fournisseur
-* Mail relance commande fournisseur
+* Sending email on supplier order
+* Sending email on supplier order relaunch
 
 ###  [Billing And Payment - Vendor Invoices Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-vendor-invoices-area)
-* Mail envoi facture fournisseur
-* Mail relance facture fournisseur
+* Sending Email On supplier billing 
+* Sending email on relaunch supplier billing 
 
 ### [Billing And Payment Area - Customer Invoices](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-customer-invoices-area)
-* Mail envoi facture
-* Mail relance de facture
-* Mail 2ème relance de facture
-* Mail relance avant contentieux
-* Mail relance infos contentieux
+* Sending email on bill
+* Sending email on relaunch billing
+* Sending email on second relaunch billing
+* Sending email on relaunch before contentious
+* Sending email on relaunch contentious
 
 ### [Ticket Area](https://github.com/elisa34/mondepot/wiki/available-templates#ticket-area)
-* Mail ouverture de ticket
-* Mail mise à jour de ticket
-* Mail fin de ticket
+* Sending email on new ticket
+* Sending email on ticket updated 
+* Sending email on ticket closed
