@@ -17,4 +17,5 @@ Now you should have the _Dolitemplate_ module and you can activate it
 ## Method 2
 ### [Copy This](https://github.com/elisa34/mondepot/wiki/How-To-Use-%3F#copy-this)
 Copy the following line in _dolibarr/htdocs/custom_
+
 git clone https://github.com/Eoxia/dolimail.git
