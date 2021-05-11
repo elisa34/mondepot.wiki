@@ -47,6 +47,8 @@
 * [Comment ça marche?](https://github.com/elisa34/mondepot/wiki/Comment-%C3%A7a-marche%3F#comment-ca-marche)
 
 ## Templates disponibles 
+* [Module produits et services](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
 * [Module projets](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
 * [Module commerce](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
-* [Module facturation](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
+* [Module facturation/paiements](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
+* [Module ticket](https://github.com/elisa34/mondepot/wiki/Templates-disponibles)
