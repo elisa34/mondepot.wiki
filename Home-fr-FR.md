@@ -1,7 +1,7 @@
 ![Logo](https://www.dolibarr.org/medias/image/www.dolibarr.org/images/dolibarr_logo.svg)
 
 1. [Qu'est ce que DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#quest-ce-que-dolitemplate)
-2. [A quoi sert DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#%C3%80-quoi-sert-dolitemplate)
+2. [A quoi sert DoliTemplate?](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#à-quoi-sert-dolitemplate)
 3. [Traduction](https://github.com/elisa34/mondepot/wiki/Home-fr-FR#traduction)
 
 # Qu'est ce que DoliTemplate?
