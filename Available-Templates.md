@@ -1,11 +1,11 @@
-### [Product And Services Area](https://github.com/elisa34/mondepot/wiki/available-templates#produc-and-services-area)
+### [Product And Services Area](https://github.com/elisa34/mondepot/wiki/available-templates#product-and-services-area)
 * Sending email on Delivery receipt supplier
 
 ### [Projects Area](https://github.com/elisa34/mondepot/wiki/available-templates#projects-area)
 * Sending email on project recap 
 * Sending email on project summary 
 
-### [Commerce - Commercial Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commerce-commercial-proposals-area)
+### [Commerce - Commercial Proposals Area](https://github.com/elisa34/mondepot/wiki/available-templates#commercial-proposals-area)
 * Sending email on commercial proposal
 * Sending email on proposal relaunch
 * Sending email on second proposal relaunch
@@ -30,7 +30,7 @@
 * Sending Email On supplier billing 
 * Sending email on relaunch supplier billing 
 
-### [Billing And Payment Area - Customer Invoices](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-customer-invoices-area)
+### [Billing And Payment - Customer Invoices Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment-customer-invoices-area)
 * Sending email on bill
 * Sending email on relaunch billing
 * Sending email on second relaunch billing
