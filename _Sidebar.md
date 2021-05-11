@@ -8,9 +8,9 @@
 
 ## How To Install
 ### Method 1
-* [Step 1](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#step-1)
-* [Step 2](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#step-2)
-* [Step 3](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#step-3)
+* [Step 1](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-1)
+* [Step 2](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-2)
+* [Step 3](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-3)
 
 ### Method 2
 * [Copy This](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copy-this)
@@ -33,9 +33,9 @@
 
 ## Comment l'installer? 
 ### Methode 1
-* [Etape 1](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#etape-1)
-* [Etape 2](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#etape-2)
-* [Etape 3](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#etape-3)
+* [Etape 1](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#etape-1)
+* [Etape 2](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#etape-2)
+* [Etape 3](https://github.com/elisa34/mondepot/wiki/Comment-l'installer%3F#etape-3)
 
 ### Methode 2
 * [Copiez ceci](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copiez-ceci)
