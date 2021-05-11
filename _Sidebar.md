@@ -8,9 +8,9 @@
 
 ## How To Install
 ### Method 1
-* [Step 1](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-1)
-* [Step 2](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-2)
-* [Step 3](https://github.com/elisa34/mondepot/wiki/how-to-install%3F#step-3)
+* [Step 1](https://github.com/elisa34/mondepot/wiki/how-to-install-%3F#step-1)
+* [Step 2](https://github.com/elisa34/mondepot/wiki/how-to-install-%3F#step-2)
+* [Step 3](https://github.com/elisa34/mondepot/wiki/how-to-install-%3F#step-3)
 
 ### Method 2
 * [Copy This](https://github.com/elisa34/mondepot/wiki/How-To-Install-%3F#copy-this)
