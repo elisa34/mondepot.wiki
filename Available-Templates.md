@@ -26,7 +26,7 @@
 * Sending email on supplier order
 * Sending email on supplier order relaunch
 
-###  Billing And Payment - Vendor Invoices Area
+### [Billing And Payment - Vendor Invoices Area](https://github.com/elisa34/mondepot/wiki/available-templates#billing-and-payment---vendor-invoices-area)
 * Sending Email On supplier billing 
 * Sending email on relaunch supplier billing 
 
