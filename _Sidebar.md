@@ -1,6 +1,5 @@
-![usa](https://tinypng.com/web/output/d9nukbc74zuv18wjp04yhwnqxk2zd8et/illustration-du-drapeau-etats-unis_53876-18165.jpeg) ![france](https://tinypng.com/web/output/vek3pacw241q9ax6c1ymkjj82kh7vzct/langfr-225px-Flag_of_France.svg.png)
-
-
+<a href="https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png" alt="en-US"></a>
+<a href="https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png" alt="fr-FR"></a>
 
 # Home
 * [What Is DoliTemplate](https://github.com/elisa34/mondepot/wiki#what-is-doliTemplate)
@@ -21,3 +20,4 @@
 
 ## How It Works
 * [How Does It Works?](https://github.com/elisa34/mondepot/wiki/How-It-Works%3F#how-does-it-works)
+
